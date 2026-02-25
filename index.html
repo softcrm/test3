@@ -13,6 +13,9 @@
     <!-- Tailwind CSS (유틸리티 클래스 기반의 빠른 스타일링 프레임워크) -->
     <script src="https://cdn.tailwindcss.com"></script>
     
+    <!-- FontAwesome 로드 (아이콘 사용을 위한 CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
     <!-- 사용자 정의 설정 (브랜드 컬러 및 폰트 적용) -->
     <script>
         tailwind.config = {
@@ -68,7 +71,11 @@
                 <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
                     <span class="text-2xl font-bold text-brand-600 tracking-tight">Glassme</span>
                 </div>
-                <div>
+                <div class="flex items-center gap-4">
+                    <!-- 모델 섹션으로 이동하는 아이콘 링크 -->
+                    <a href="#models" class="text-gray-400 hover:text-brand-600 transition-colors duration-200 p-2" aria-label="모델 갤러리로 이동" title="모델 갤러리">
+                        <i class="fa-solid fa-binoculars text-xl"></i>
+                    </a>
                     <a href="#consultation" class="inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-brand-600 hover:bg-brand-500 transition-colors duration-200">
                         상담 예약하기
                     </a>
@@ -82,8 +89,8 @@
         <section id="hero" class="pt-32 pb-20 sm:pt-40 sm:pb-24 lg:pb-32 bg-gradient-to-b from-brand-50 to-white relative overflow-hidden">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-gray-900 mb-6 leading-tight">
-                    당신의 시선이 머무는 모든 순간,<br>
-                    <span class="text-brand-600">글라스미</span>가 함께합니다.
+                    당신의 시선이 머무는  순간,<br>
+                    <span class="text-brand-600">글라스미</span>가 항상 함께합니다.
                 </h1>
                 <p class="mt-4 max-w-2xl mx-auto text-lg sm:text-xl text-gray-600 mb-10 leading-relaxed">
                     정밀한 검안부터 맞춤형 제작까지,<br class="hidden sm:block"> 나에게 딱 맞는 안경을 글라스미에서 만나보세요.
@@ -143,7 +150,7 @@
                         </p>
                         <div class="space-y-3 mt-6 pt-6 border-t border-gray-50">
                             <div>
-                                <span class="block font-semibold text-gray-800">프리미엄 소재</span>
+                                <span class="block font-semibold text-gray-800">프리미 소재</span>
                                 <span class="term-highlight">함수율: 렌즈가 머금고 있는 수분의 비율</span>
                                 <p class="text-sm text-gray-500 mt-1">함수율이 높은 제품을 선별하여 장시간 착용에도 건조함 없는 편안함을 약속합니다.</p>
                             </div>
@@ -166,6 +173,74 @@
                                 <p class="text-sm text-gray-500 mt-1">인증된 렌즈만을 사용하여 눈의 노화와 질환을 예방합니다.</p>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 모델 컬렉션 Section (사회적 증거 및 시각적 매력 강화) -->
+        <section id="models" class="py-20 bg-gray-50 border-y border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4">글라스미와 함께하는 눈부신 순간들</h2>
+                    <p class="text-lg text-gray-600">다양한 라이프스타일에 자연스럽게 스며드는 디자인을 확인해보세요.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- 모델 이미지 1 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-full h-80 bg-gray-200 flex items-center justify-center border-b border-gray-100 overflow-hidden">
+                            <!-- 수정됨: 작동하지 않는 API 대신, 직접 이미지를 불러오는 CDN URL로 교체 -->
+                            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80" alt="해변 모래 위의 검은색 선글라스" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="p-6 text-center">
+                            <h3 class="text-lg font-bold text-gray-900 mb-1">바캉스 & 릴랙스</h3>
+                            <p class="text-sm text-gray-600">해변의 여유를 완성하는 선글라스</p>
+                        </div>
+                    </div>
+
+                    <!-- 모델 이미지 2 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-full h-80 bg-gray-200 flex items-center justify-center p-6 text-center border-b border-gray-100">
+                            <span class="text-sm text-gray-500 font-medium leading-relaxed">
+                                
+                            </span>
+                        </div>
+                        <div class="p-6 text-center">
+                            <h3 class="text-lg font-bold text-gray-900 mb-1">모던 & 프로페셔널</h3>
+                            <p class="text-sm text-gray-600">지적인 이미지를 완성하는 메탈 프레임</p>
+                        </div>
+                    </div>
+
+                    <!-- 모델 이미지 3 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-full h-80 bg-gray-200 flex items-center justify-center p-6 text-center border-b border-gray-100">
+                            <span class="text-sm text-gray-500 font-medium leading-relaxed">
+                                
+                            </span>
+                        </div>
+                        <div class="p-6 text-center">
+                            <h3 class="text-lg font-bold text-gray-900 mb-1">시크 & 스타일리시</h3>
+                            <p class="text-sm text-gray-600">강렬한 햇빛 아래서도 빛나는 선글라스</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 동영상 가이드 Section (제품 관리 방법 안내 및 체류 시간 증대) -->
+        <section id="video-guide" class="py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4">올바른 안경 관리 가이드</h2>
+                    <p class="text-lg text-gray-600">오래도록 깨끗하고 선명하게 착용하기 위한 안경 세척 방법을 영상으로 확인해보세요.</p>
+                </div>
+                
+                <!-- 비디오 컨테이너: 디자인 일관성을 위한 둥근 모서리 및 그림자 적용 -->
+                <div class="rounded-3xl overflow-hidden shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] border border-gray-100 bg-gray-50 transform hover:scale-[1.01] transition-transform duration-300">
+                    <!-- 제공된 Vimeo 삽입 코드 -->
+                    <div style="padding:75% 0 0 0;position:relative;">
+                        <iframe src="https://player.vimeo.com/video/1168080449?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="안경_세척_방법_동영상_제작"></iframe>
                     </div>
                 </div>
             </div>
@@ -268,325 +343,8 @@
         </div>
     </div>
 
-    <!-- JavaScript 로직 -->
-    <script>
-        // 폼 제출 이벤트 처리
-        document.getElementById('registrationForm').addEventListener('submit', function(event) {
-            // 기본 제출 동작(페이지 새로고침) 방지
-            event.preventDefault();
-            
-            // 입력된 데이터 가져오기 (실제 운영 환경에서는 서버로 전송해야 함)
-            const userName = document.getElementById('userName').value;
-            const userPhone = document.getElementById('userPhone').value;
-            const product = document.querySelector('input[name="product"]:checked').value;
-            
-            // 성공 모달 표시
-            const modal = document.getElementById('successModal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-            
-            // 폼 초기화
-            this.reset();
-            // 라디오 버튼 기본값(안경) 재선택
-            document.querySelector('input[name="product"][value="안경"]').checked = true;
-        });
-
-        // 모달 닫기 함수
-        function closeModal() {
-            const modal = document.getElementById('successModal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        // 전화번호 자동 하이픈 추가 (UX 개선)
-        document.getElementById('userPhone').addEventListener('input', function(e) {
-            // 숫자만 추출
-            let number = e.target.value.replace(/[^0-9]/g, '');
-            let phone = '';
-
-            // 길이에 따라 하이픈 삽입
-            if (number.length < 4) {
-                return number;
-            } else if (number.length < 7) {
-                phone = number.substr(0, 3) + '-' + number.substr(3);
-            } else if (number.length < 11) {
-                phone = number.substr(0, 3) + '-' + number.substr(3, 3) + '-' + number.substr(6);
-            } else {
-                phone = number.substr(0, 3) + '-' + number.substr(3, 4) + '-' + number.substr(7);
-            }
-            e.target.value = phone;
-        });
-    </script>
-</body>
-</html><!DOCTYPE html>
-<html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>글라스미(Glassme) - 당신의 시선이 머무는 모든 순간</title>
-    
-    <!-- 폰트 로드: Noto Sans KR (가독성이 높은 산세리프 폰트) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS (유틸리티 클래스 기반의 빠른 스타일링 프레임워크) -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- 사용자 정의 설정 (브랜드 컬러 및 폰트 적용) -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"Noto Sans KR"', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            50: '#f0f9ff',
-                            100: '#e0f2fe',
-                            500: '#0ea5e9',
-                            600: '#0284c7', // 메인 블루 톤
-                            900: '#0c4a6e',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        /* 부드러운 스크롤 효과 */
-        html {
-            scroll-behavior: smooth;
-        }
-        
-        /* 전문 용어 해설을 위한 강조 스타일 */
-        .term-highlight {
-            background-color: #f0f9ff;
-            color: #0284c7;
-            padding: 0.125rem 0.375rem;
-            border-radius: 0.25rem;
-            font-size: 0.875em;
-            font-weight: 500;
-            display: inline-block;
-            margin-top: 0.25rem;
-        }
-
-        /* 모달 (팝업 창) 숨김 처리 유틸리티 */
-        .hidden {
-            display: none !important;
-        }
-    </style>
-</head>
-<body class="font-sans text-gray-800 antialiased bg-white selection:bg-brand-100 selection:text-brand-900">
-
-    <!-- 네비게이션 바 -->
-    <header class="fixed w-full bg-white/90 backdrop-blur-sm border-b border-gray-100 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
-                    <span class="text-2xl font-bold text-brand-600 tracking-tight">Glassme</span>
-                </div>
-                <div>
-                    <a href="#consultation" class="inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-brand-600 hover:bg-brand-500 transition-colors duration-200">
-                        상담 예약하기
-                    </a>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <!-- Hero Section (사용자가 가장 먼저 마주하는 핵심 영역) -->
-        <section id="hero" class="pt-32 pb-20 sm:pt-40 sm:pb-24 lg:pb-32 bg-gradient-to-b from-brand-50 to-white relative overflow-hidden">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-gray-900 mb-6 leading-tight">
-                    당신의 시선이 머무는 모든 순간,<br>
-                    <span class="text-brand-600">글라스미</span>가 함께합니다.
-                </h1>
-                <p class="mt-4 max-w-2xl mx-auto text-lg sm:text-xl text-gray-600 mb-10 leading-relaxed">
-                    정밀한 검안부터 맞춤형 제작까지,<br class="hidden sm:block"> 나에게 딱 맞는 안경을 글라스미에서 만나보세요.
-                </p>
-                <div class="flex justify-center gap-4">
-                    <a href="#consultation" class="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-lg text-white bg-brand-600 hover:bg-brand-500 shadow-lg hover:shadow-xl transition-all duration-200 transform hover:-translate-y-1">
-                        무료 상담 신청하기
-                    </a>
-                    <a href="#services" class="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-lg text-brand-600 bg-brand-50 hover:bg-brand-100 transition-all duration-200">
-                        서비스 알아보기
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Service Section (핵심 서비스 및 전문 용어 설명) -->
-        <section id="services" class="py-20 bg-white">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-4">글라스미만의 특별한 서비스</h2>
-                    <p class="text-lg text-gray-600">고객님의 눈 건강과 스타일을 위한 최적의 솔루션을 제공합니다.</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
-                    <!-- 서비스 1: 안경 맞춤 및 제작 -->
-                    <div class="bg-white rounded-2xl p-8 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-gray-100 hover:border-brand-200 hover:shadow-[0_8px_30px_-4px_rgba(2,132,199,0.1)] transition-all duration-300">
-                        <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center mb-6 text-brand-600">
-                            <!-- 인라인 SVG 아이콘 -->
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-3">안경 맞춤 및 제작</h3>
-                        <p class="text-gray-600 leading-relaxed mb-4">
-                            1:1 개인별 최적화 검안 시스템을 통해 가장 편안한 도수를 찾아드립니다.
-                        </p>
-                        <div class="space-y-3 mt-6 pt-6 border-t border-gray-50">
-                            <div>
-                                <span class="block font-semibold text-gray-800">정밀 굴절 검사</span>
-                                <span class="term-highlight">눈의 도수를 측정하는 과정</span>
-                                <p class="text-sm text-gray-500 mt-1">시력 상태를 정밀하게 파악합니다.</p>
-                            </div>
-                            <div>
-                                <span class="block font-semibold text-gray-800">개인 맞춤 피팅</span>
-                                <span class="term-highlight">안경테를 얼굴에 맞게 조정하는 작업</span>
-                                <p class="text-sm text-gray-500 mt-1">개인의 얼굴형에 맞는 완벽한 착용감을 제공합니다.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 서비스 2: 콘택트 렌즈 -->
-                    <div class="bg-white rounded-2xl p-8 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-gray-100 hover:border-brand-200 hover:shadow-[0_8px_30px_-4px_rgba(2,132,199,0.1)] transition-all duration-300">
-                        <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center mb-6 text-brand-600">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-3">콘택트 렌즈</h3>
-                        <p class="text-gray-600 leading-relaxed mb-4">
-                            일회용 렌즈부터 하드 렌즈까지, 다양한 브랜드와 종류를 보유하고 있습니다.
-                        </p>
-                        <div class="space-y-3 mt-6 pt-6 border-t border-gray-50">
-                            <div>
-                                <span class="block font-semibold text-gray-800">프리미엄 소재</span>
-                                <span class="term-highlight">함수율: 렌즈가 머금고 있는 수분의 비율</span>
-                                <p class="text-sm text-gray-500 mt-1">함수율이 높은 제품을 선별하여 장시간 착용에도 건조함 없는 편안함을 약속합니다.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 서비스 3: 선글라스 -->
-                    <div class="bg-white rounded-2xl p-8 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-gray-100 hover:border-brand-200 hover:shadow-[0_8px_30px_-4px_rgba(2,132,199,0.1)] transition-all duration-300">
-                        <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center mb-6 text-brand-600">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-3">선글라스</h3>
-                        <p class="text-gray-600 leading-relaxed mb-4">
-                            자외선 차단은 기본, 스타일까지 놓치지 않는 최신 트렌드 라인업을 확인하세요.
-                        </p>
-                        <div class="space-y-3 mt-6 pt-6 border-t border-gray-50">
-                            <div>
-                                <span class="block font-semibold text-gray-800">완벽한 자외선 차단</span>
-                                <span class="term-highlight">UV400: 가시광선 중 자외선을 99% 이상 차단</span>
-                                <p class="text-sm text-gray-500 mt-1">인증된 렌즈만을 사용하여 눈의 노화와 질환을 예방합니다.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA Section (Call To Action: 상담 신청 폼) -->
-        <section id="consultation" class="py-24 bg-brand-900 relative">
-            <!-- 배경 데코레이션 -->
-            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 20px 20px;"></div>
-            
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
-                    <div class="px-8 py-12 sm:px-12 lg:px-16 text-center border-b border-gray-100">
-                        <h2 class="text-3xl font-bold text-gray-900 mb-4">지금 바로 상담 예약하고 특별한 혜택을 확인하세요.</h2>
-                        <p class="text-gray-500">전문 안경사가 고객님에게 가장 적합한 제품을 제안해 드립니다.</p>
-                    </div>
-                    <div class="px-8 py-12 sm:px-12 lg:px-16 bg-gray-50">
-                        <!-- 폼 (Form) 요소 -->
-                        <form id="registrationForm" class="space-y-6">
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                                <!-- 성명 입력 -->
-                                <div>
-                                    <label for="userName" class="block text-sm font-medium text-gray-700 mb-2">성명</label>
-                                    <input type="text" id="userName" name="userName" required placeholder="예: 홍길동" 
-                                        class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-colors bg-white">
-                                </div>
-                                <!-- 연락처 입력 -->
-                                <div>
-                                    <label for="userPhone" class="block text-sm font-medium text-gray-700 mb-2">연락처</label>
-                                    <input type="tel" id="userPhone" name="userPhone" required placeholder="예: 010-0000-0000" pattern="[0-9]{2,3}-[0-9]{3,4}-[0-9]{4}" title="010-0000-0000 형식으로 입력해주세요."
-                                        class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-colors bg-white">
-                                </div>
-                            </div>
-                            
-                            <!-- 관심 상품명 선택 -->
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-3">관심 상품명</label>
-                                <div class="grid grid-cols-3 gap-4">
-                                    <label class="cursor-pointer">
-                                        <input type="radio" name="product" value="안경" class="peer sr-only" required checked>
-                                        <div class="text-center px-4 py-3 rounded-lg border border-gray-300 peer-checked:border-brand-500 peer-checked:bg-brand-50 peer-checked:text-brand-600 font-medium transition-all hover:bg-gray-50">
-                                            안경
-                                        </div>
-                                    </label>
-                                    <label class="cursor-pointer">
-                                        <input type="radio" name="product" value="렌즈" class="peer sr-only">
-                                        <div class="text-center px-4 py-3 rounded-lg border border-gray-300 peer-checked:border-brand-500 peer-checked:bg-brand-50 peer-checked:text-brand-600 font-medium transition-all hover:bg-gray-50">
-                                            렌즈
-                                        </div>
-                                    </label>
-                                    <label class="cursor-pointer">
-                                        <input type="radio" name="product" value="선글라스" class="peer sr-only">
-                                        <div class="text-center px-4 py-3 rounded-lg border border-gray-300 peer-checked:border-brand-500 peer-checked:bg-brand-50 peer-checked:text-brand-600 font-medium transition-all hover:bg-gray-50">
-                                            선글라스
-                                        </div>
-                                    </label>
-                                </div>
-                            </div>
-
-                            <!-- 제출 버튼 -->
-                            <div class="pt-4">
-                                <button type="submit" class="w-full flex justify-center py-4 px-4 border border-transparent rounded-lg shadow-sm text-lg font-bold text-white bg-brand-600 hover:bg-brand-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-500 transition-all duration-200">
-                                    무료 상담 신청하기
-                                </button>
-                                <p class="text-xs text-center text-gray-400 mt-4">입력하신 정보는 상담 목적으로만 사용되며, 안전하게 보호됩니다.</p>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- 푸터 (Footer) -->
-    <footer class="bg-gray-50 border-t border-gray-200 py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left flex flex-col sm:flex-row justify-between items-center">
-            <div class="mb-4 sm:mb-0">
-                <span class="text-xl font-bold text-gray-900 tracking-tight">Glassme</span>
-                <p class="text-sm text-gray-500 mt-2">합리적인 가격, 정밀한 검안, 트렌디한 스타일</p>
-            </div>
-            <div class="text-sm text-gray-400">
-                &copy; 2026 Glassme. All rights reserved.
-            </div>
-        </div>
-    </footer>
-
-    <!-- 결과 안내 모달 팝업 (브라우저 기본 alert 대신 사용) -->
-    <div id="successModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-gray-900/50 backdrop-blur-sm px-4">
-        <div class="bg-white rounded-2xl p-8 max-w-sm w-full text-center shadow-2xl transform scale-100 transition-transform duration-300">
-            <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-green-100 mb-4">
-                <svg class="h-6 w-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-                </svg>
-            </div>
-            <h3 class="text-lg leading-6 font-bold text-gray-900 mb-2">신청이 완료되었습니다!</h3>
-            <p class="text-sm text-gray-500 mb-6">입력하신 연락처로 곧 전문 안경사가 안내 전화를 드릴 예정입니다.</p>
-            <button onclick="closeModal()" class="w-full inline-flex justify-center rounded-lg border border-transparent shadow-sm px-4 py-2 bg-brand-600 text-base font-medium text-white hover:bg-brand-500 focus:outline-none transition-colors">
-                확인
-            </button>
-        </div>
-    </div>
+    <!-- 비메오 플레이어 API 로드 -->
+    <script src="https://player.vimeo.com/api/player.js"></script>
 
     <!-- JavaScript 로직 -->
     <script>
